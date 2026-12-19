@@ -1,0 +1,11 @@
+{
+  "wallet": "CrNM916PF2ZC5ZSAbXaqtQ33dAiyKn25onD7qUcXZ3AL",
+  "initialUSDC": 1000,
+  "orderUSDC": 50,
+  "fast": 3,
+  "slow": 8,
+  "stopLossPct": 2,
+  "takeProfitPct": 4,
+  "costBps": 15,
+  "intervalSeconds": 60
+}
